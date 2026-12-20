@@ -1,13 +1,13 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MHGQH8VP"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+<!-- Google Tag Manager -->
+<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','GTM-MHGQH8VP');</script>
+<!-- End Google Tag Manager -->
 <meta charset="utf-8">
 <title>زراعة وتقويم الأسنان في شبين الكوم | مركز د. محمد أبو الغار</title>
 <meta name="claude:search" content="صفحة هبوط لمركز د. محمد أبو الغار لزراعة وتقويم الأسنان في شبين الكوم. فيها شرح لخدمتي زراعة الأسنان وتقويم الأسنان وخطوات الحجز وأسئلة شائعة، وأزرار اتصال وواتساب وخريطة المركز. التصميم هادئ بألوان أخضر داكن وأبيض، وبيشبه صفحات العيادات والمراكز الطبية.">
@@ -166,6 +166,27 @@
   @media (min-width: 760px) { .visit { grid-template-columns: 1.2fr 1fr; align-items: center; } }
   .visit .num { direction: ltr; unicode-bidi: isolate; display: inline-block; font-family: "Cairo", sans-serif; font-weight: 700; font-size: 1.8rem; text-decoration: none; }
 
+  /* Logo & photos */
+  .brand .logo { display: block; width: 11.5rem; height: auto; }
+  .hero-photo { margin: 2.2rem 0 0; }
+  .hero-photo img { display: block; width: 100%; height: auto; border-radius: 18px; aspect-ratio: 16/9; object-fit: cover; }
+  @media (min-width: 900px) {
+    .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; align-items: start; }
+    .hero .wrap > * { grid-column: 1; }
+    .hero .hero-photo { grid-column: 2; grid-row: 1 / span 4; margin-top: .5rem; }
+    .hero-photo img { aspect-ratio: 4/5; }
+  }
+  .cases { margin-top: 1.6rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+  .cases img { display: block; width: 100%; height: auto; border-radius: 14px; }
+  .note { margin-top: 1rem; color: var(--ink-soft); font-size: .95rem; }
+  .gallery { margin-top: 1.6rem; display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
+  .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; aspect-ratio: 16/9; }
+  .gallery .tall { grid-column: 1 / -1; aspect-ratio: 4/3; object-position: center 40%; }
+  @media (min-width: 760px) {
+    .gallery { grid-template-columns: 1fr 1.4fr; grid-template-rows: 1fr 1fr; }
+    .gallery .tall { grid-column: 1; grid-row: 1 / span 2; aspect-ratio: auto; }
+  }
+
   footer { padding-block: 1.5rem 2rem; color: var(--ink-soft); font-size: .9rem; }
 
   /* Sticky action bar */
@@ -182,11 +203,16 @@
 </style>
 </head>
 <body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-MHGQH8VP"
+height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
 
 <div class="wrap">
   <div class="brand-row">
-    <div class="brand">مركز د. محمد أبو الغار
-      <small>لزراعة وتقويم الأسنان · شبين الكوم</small>
+    <div class="brand">
+      <img class="logo" src="images/logo.png" width="600" height="203" alt="مركز د. محمد أبو الغار لطب الأسنان">
+      <small>زراعة · تقويم · تجميل الأسنان · شبين الكوم</small>
     </div>
     <a class="top-call" href="tel:+201070752696">اتصل</a>
   </div>
@@ -211,6 +237,10 @@
       <li>كشف وتقييم للحالة أولاً</li>
       <li>خطة علاج واضحة قبل البدء</li>
     </ul>
+
+    <figure class="hero-photo">
+      <img src="images/reception.webp" width="1200" height="675" alt="استقبال مركز د. محمد أبو الغار في شبين الكوم" fetchpriority="high">
+    </figure>
   </div>
 </header>
 
@@ -249,6 +279,38 @@
           <a class="btn btn-call" href="tel:+201070752696">احجز كشف تقويم</a>
         </div>
       </article>
+    </div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <h2>نتايج من شغلنا</h2>
+    <p class="section-lead">صور قبل وبعد لحالات اتعالجت في المركز.</p>
+    <div class="cases">
+      <img src="images/case-1.webp" width="900" height="900" loading="lazy" alt="حالة قبل وبعد العلاج 1">
+      <img src="images/case-2.webp" width="900" height="900" loading="lazy" alt="حالة قبل وبعد العلاج 2">
+      <img src="images/case-3.webp" width="900" height="900" loading="lazy" alt="حالة قبل وبعد العلاج 3">
+      <img src="images/case-4.webp" width="900" height="900" loading="lazy" alt="حالة قبل وبعد العلاج 4">
+      <img src="images/case-5.webp" width="900" height="900" loading="lazy" alt="حالة قبل وبعد العلاج 5">
+      <img src="images/case-6.webp" width="900" height="900" loading="lazy" alt="حالة قبل وبعد العلاج 6">
+    </div>
+    <p class="note">النتيجة بتختلف من حالة لحالة، والدكتور بيحدد المناسب ليك بعد الكشف.</p>
+    <div class="btns" style="margin-top:1.2rem">
+      <a class="btn btn-call" href="tel:+201070752696">احجز كشف</a>
+      <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">ابعت صورة حالتك على واتساب</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="center">
+  <div class="wrap">
+    <h2>جوه المركز</h2>
+    <p class="section-lead">مكان نضيف ومريح، وأجهزة حديثة.</p>
+    <div class="gallery">
+      <img class="tall" src="images/chair-2.webp" width="926" height="1280" loading="lazy" alt="غرفة الكشف وكرسي الأسنان">
+      <img src="images/waiting.webp" width="1200" height="675" loading="lazy" alt="صالة الانتظار">
+      <img src="images/chair.webp" width="1200" height="675" loading="lazy" alt="كرسي الأسنان">
     </div>
   </div>
 </section>
