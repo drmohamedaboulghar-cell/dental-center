@@ -221,6 +221,10 @@ a.offer .more { display: block; margin-top: .3rem; font-size: 1.05rem; text-deco
 
 /* Prices */
 .offer .was { display: block; margin-top: .3rem; font-size: 1.05rem; font-weight: 500; color: var(--panel-soft); }
-.prices { margin-top: 1.4rem; font-size: 1.15rem; }
-.prices td, .prices strong { white-space: nowrap; }
-.prices th { padding-inline-end: 1.2rem; }
+.offer.choice strong { font-size: 1.2em; }
+.options { margin: 1.4rem 0; display: grid; gap: 1rem; }
+.options div { padding: 1.1rem 1.3rem; border: 1.5px solid var(--line); border-radius: 1rem; background: var(--surface); }
+.options dt { font-family: "Cairo", sans-serif; font-weight: 700; font-size: 1.2rem; }
+.options dd { margin: .3rem 0 0; }
+.options strong { font-size: 1.2em; white-space: nowrap; }
+@media (min-width: 760px) { .options { grid-template-columns: 1fr 1fr; } }
