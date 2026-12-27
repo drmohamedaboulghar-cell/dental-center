@@ -202,7 +202,7 @@ footer { padding-block: 1.5rem 2rem; color: var(--ink-soft); font-size: .9rem; }
 
 /* Offer in the page header */
 .hero .offer { margin: 1.4rem 0 0; max-width: 34rem; text-decoration: none; display: block; }
-.hero .offer + .dial { margin-top: 1rem; }
+.hero .offer + .dial, .hero .offer + .offer { margin-top: 1rem; }
 a.offer .more { display: block; margin-top: .3rem; font-size: 1.05rem; text-decoration: underline; text-underline-offset: .3em; }
 .dial.light { background: var(--surface); color: var(--ink); border: 1.5px solid var(--line); }
 .dial.light .label { color: var(--ink-soft); }
@@ -217,11 +217,10 @@ a.offer .more { display: block; margin-top: .3rem; font-size: 1.05rem; text-deco
 .hours th, .hours td { text-align: start; padding: .4rem 0; border-top: 1.5px solid var(--line); }
 .hours th { padding-inline-end: 2rem; font-weight: 700; }
 .service .links { display: flex; flex-wrap: wrap; gap: .7rem; }
-@media (min-width: 900px) { .hero .hero-photo { grid-row: 1 / span 6; } }
+@media (min-width: 900px) { .hero .hero-photo { grid-row: 1 / span 7; } }
 
 /* Prices */
 .offer .was { display: block; margin-top: .3rem; font-size: 1.05rem; font-weight: 500; color: var(--panel-soft); }
-.offer.choice strong { font-size: 1.2em; }
 .options { margin: 1.4rem 0; display: grid; gap: 1rem; }
 .options div { padding: 1.1rem 1.3rem; border: 1.5px solid var(--line); border-radius: 1rem; background: var(--surface); }
 .options dt { font-family: "Cairo", sans-serif; font-weight: 700; font-size: 1.2rem; }
