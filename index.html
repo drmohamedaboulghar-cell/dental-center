@@ -13,201 +13,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="claude:search" content="صفحة هبوط لمركز د. محمد أبو الغار لزراعة وتقويم الأسنان في شبين الكوم. فيها شرح لخدمتي زراعة الأسنان وتقويم الأسنان وخطوات الحجز وأسئلة شائعة، وأزرار اتصال وواتساب وخريطة المركز. التصميم هادئ بألوان أخضر داكن وأبيض، وبيشبه صفحات العيادات والمراكز الطبية.">
 <meta name="description" content="زراعة وتقويم الأسنان في شبين الكوم. كشف وتقييم الحالة وخطة علاج واضحة. اتصل أو ابعت واتساب واحجز ميعادك.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
-<style>
-  :root {
-    --bg: #eef3f8;
-    --surface: #ffffff;
-    --sage: #dfeaf3;
-    --ink: #16304f;
-    --ink-soft: #4a6178;
-    --line: #c5d4e2;
-    --brand: #12808c;
-    --brand-ink: #ffffff;
-    --panel: #16304f;
-    --panel-ink: #eef3f8;
-    --panel-soft: #9fb7d0;
-    --wa: #17803f;
-    --wa-ink: #ffffff;
-    --focus: #b45f06;
-    color-scheme: light;
-
-    box-sizing: border-box;
-    padding-top: env(safe-area-inset-top, 0px);
-    padding-bottom: env(safe-area-inset-bottom, 0px);
-  }
-
-  *, *::before, *::after { box-sizing: border-box; }
-  html { scroll-padding-top: env(safe-area-inset-top, 0px); scroll-behavior: smooth; }
-  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-  body {
-    margin: 0;
-    background: var(--bg);
-    color: var(--ink);
-    font-family: "Tajawal", "Segoe UI", Tahoma, Arial, sans-serif;
-    font-size: 1.0625rem;
-    line-height: 1.85;
-    padding-bottom: 5.5rem;
-  }
-  h1, h2, h3 {
-    font-family: "Cairo", "Tajawal", Tahoma, Arial, sans-serif;
-    line-height: 1.35;
-    margin: 0;
-    font-weight: 800;
-  }
-  p { margin: 0; }
-  a { color: inherit; }
-  :focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; border-radius: 6px; }
-
-  .wrap { width: 100%; max-width: 64rem; margin-inline: auto; padding-inline: 1.25rem; }
-
-  .brand-row {
-    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-    padding-block: 1.1rem;
-  }
-  .brand { font-family: "Cairo", Tahoma, sans-serif; font-weight: 700; font-size: 1.15rem; }
-  .brand small { display: block; font-family: "Tajawal", sans-serif; font-weight: 400; font-size: .85rem; color: var(--ink-soft); }
-  .top-call { font-weight: 600; text-decoration: none; border: 1.5px solid var(--ink); padding: .35rem .9rem; border-radius: 999px; white-space: nowrap; }
-
-  /* Hero */
-  .hero { padding-block: 2rem 3rem; }
-  .hero h1 { font-size: clamp(2.2rem, 8.5vw, 4.6rem); max-width: 14ch; }
-  .hero .lead { margin-top: 1.1rem; max-width: 34rem; color: var(--ink-soft); font-size: 1.15rem; }
-
-  .dial {
-    margin-top: 2rem;
-    background: var(--panel);
-    color: var(--panel-ink);
-    border-radius: 18px 18px 18px 4px;
-    padding: 1.4rem 1.4rem 1.5rem;
-    max-width: 34rem;
-  }
-  .dial .label { color: var(--panel-soft); font-size: .95rem; }
-  .dial .number {
-    display: block; direction: ltr; text-align: right; unicode-bidi: isolate;
-    font-family: "Cairo", sans-serif; font-weight: 700;
-    font-size: clamp(2.4rem, 11vw, 3.8rem); letter-spacing: .02em; line-height: 1.2;
-    margin-block: .15rem .9rem; text-decoration: none; color: inherit;
-  }
-  .btns { display: flex; flex-wrap: wrap; gap: .7rem; }
-  .btn {
-    display: inline-flex; align-items: center; justify-content: center;
-    min-height: 3.1rem; padding: .55rem 1.4rem; border-radius: 12px;
-    font: inherit; font-weight: 600; text-decoration: none; cursor: pointer;
-    border: 2px solid transparent;
-  }
-  .btn-call { background: var(--brand); color: var(--brand-ink); }
-  .btn-wa { background: var(--wa); color: var(--wa-ink); }
-  .btn-line { border-color: var(--line); background: transparent; color: var(--ink); }
-  .dial .btn-call { background: #eef3f8; color: #16304f; }
-  .btn:hover { filter: brightness(1.06); }
-
-  .facts { margin-top: 1.6rem; display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; color: var(--ink-soft); font-size: .98rem; padding: 0; list-style: none; }
-  .facts li::before { content: ""; display: inline-block; width: .5rem; height: .5rem; border-radius: 50%; background: var(--brand); margin-inline-end: .5rem; }
-
-  /* Services */
-  section { padding-block: 3rem; }
-  .band { background: var(--sage); }
-  h2 { font-size: clamp(1.7rem, 5vw, 2.4rem); }
-  .section-lead { margin-top: .7rem; color: var(--ink-soft); max-width: 36rem; }
-
-  .service { display: grid; gap: 1rem 3rem; padding-block: 2rem; border-top: 1.5px solid var(--line); }
-  .service:last-child { border-bottom: 1.5px solid var(--line); }
-  .service h3 { font-size: 1.7rem; }
-  .service ul { margin: 0; padding-inline-start: 1.2rem; }
-  .service li { margin-bottom: .35rem; }
-  .service .btn { margin-top: .6rem; }
-  .offer {
-    margin: 0 0 1.2rem; padding: 1rem 1.3rem; border-radius: 1rem;
-    background: var(--panel); color: var(--panel-ink);
-    font-family: "Cairo", sans-serif; font-weight: 700; line-height: 1.45;
-    font-size: clamp(1.35rem, 5.6vw, 1.75rem);
-  }
-  .offer strong { display: block; font-weight: 800; font-size: 1.6em; line-height: 1.3; }
-  @media (min-width: 760px) {
-    .service { grid-template-columns: 1fr 1.3fr; align-items: start; }
-  }
-  .services-list { margin-top: 1.6rem; }
-
-  /* Steps */
-  ol.steps { list-style: none; margin: 2rem 0 0; padding: 0; counter-reset: step; display: grid; gap: 1.4rem; }
-  ol.steps li { counter-increment: step; display: grid; grid-template-columns: 3rem 1fr; gap: .9rem; align-items: start; }
-  ol.steps li::before {
-    content: counter(step);
-    display: grid; place-items: center; width: 3rem; height: 3rem; border-radius: 50%;
-    background: var(--ink); color: var(--bg);
-    font-family: "Cairo", sans-serif; font-weight: 700; font-size: 1.3rem;
-  }
-  ol.steps strong { display: block; font-family: "Cairo", sans-serif; font-size: 1.2rem; }
-  ol.steps span { color: var(--ink-soft); }
-  @media (min-width: 800px) {
-    ol.steps { grid-template-columns: repeat(4, 1fr); }
-    ol.steps li { grid-template-columns: 1fr; }
-  }
-
-  /* FAQ */
-  .faq { margin-top: 1.5rem; }
-  details { border-top: 1.5px solid var(--line); padding-block: .2rem; }
-  details:last-child { border-bottom: 1.5px solid var(--line); }
-  summary { cursor: pointer; font-weight: 600; padding-block: .9rem; list-style: none; display: flex; justify-content: space-between; gap: 1rem; }
-  summary::-webkit-details-marker { display: none; }
-  summary::after { content: "+"; font-size: 1.5rem; line-height: 1; color: var(--brand); }
-  details[open] summary::after { content: "−"; }
-  details p { padding-bottom: 1rem; color: var(--ink-soft); max-width: 40rem; }
-
-  /* Reviews */
-  .stars { color: #b7791f; letter-spacing: .15em; direction: ltr; text-align: right; font-size: 1.05rem; }
-  #reviews figure { margin: 0; }
-  #reviews blockquote { margin: .5rem 0 0; }
-  .quote-main { margin-top: 1.6rem !important; }
-  .quote-main blockquote { font-family: "Cairo", sans-serif; font-size: clamp(1.2rem, 3.6vw, 1.65rem); line-height: 1.9; font-weight: 600; max-width: 44rem; }
-  #reviews figcaption { color: var(--ink-soft); font-size: .95rem; margin-top: .7rem; }
-  .quotes { display: grid; gap: 0 3rem; margin-top: 2rem; }
-  .quotes figure { padding-block: 1.2rem; border-top: 1.5px solid var(--line); }
-  @media (min-width: 760px) { .quotes { grid-template-columns: 1fr 1fr; } }
-
-  /* Visit */
-  .visit { display: grid; gap: 1.6rem 3rem; }
-  @media (min-width: 760px) { .visit { grid-template-columns: 1.2fr 1fr; align-items: center; } }
-  .visit .num { direction: ltr; unicode-bidi: isolate; display: inline-block; font-family: "Cairo", sans-serif; font-weight: 700; font-size: 1.8rem; text-decoration: none; }
-
-  /* Logo & photos */
-  .brand .logo { display: block; width: 11.5rem; height: auto; }
-  .hero-photo { margin: 2.2rem 0 0; }
-  .hero-photo img { display: block; width: 100%; height: auto; border-radius: 18px; aspect-ratio: 16/9; object-fit: cover; }
-  @media (min-width: 900px) {
-    .hero .wrap { display: grid; grid-template-columns: 1fr 1fr; column-gap: 3rem; align-items: start; }
-    .hero .wrap > * { grid-column: 1; }
-    .hero .hero-photo { grid-column: 2; grid-row: 1 / span 4; margin-top: .5rem; }
-    .hero-photo img { aspect-ratio: 4/5; }
-  }
-  .cases { margin-top: 1.6rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
-  .cases img { display: block; width: 100%; height: auto; border-radius: 14px; }
-  .note { margin-top: 1rem; color: var(--ink-soft); font-size: .95rem; }
-  .gallery { margin-top: 1.6rem; display: grid; gap: 1rem; grid-template-columns: 1fr 1fr; }
-  .gallery img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 14px; aspect-ratio: 16/9; }
-  .gallery .tall { grid-column: 1 / -1; aspect-ratio: 4/3; object-position: center 40%; }
-  @media (min-width: 760px) {
-    .gallery { grid-template-columns: 1fr 1.4fr; grid-template-rows: 1fr 1fr; }
-    .gallery .tall { grid-column: 1; grid-row: 1 / span 2; aspect-ratio: auto; }
-  }
-
-  footer { padding-block: 1.5rem 2rem; color: var(--ink-soft); font-size: .9rem; }
-
-  /* Sticky action bar */
-  .bar {
-    position: fixed; inset-inline: 0; bottom: 0; z-index: 20;
-    display: flex; gap: .6rem; padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom, 0px));
-    background: var(--surface); border-top: 1.5px solid var(--line);
-  }
-  .bar .btn { flex: 1; min-height: 3rem; }
-  @media (min-width: 900px) {
-    .bar { display: none; }
-    body { padding-bottom: 0; }
-  }
-</style>
+<link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/tajawal-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="site.css">
+<link rel="canonical" href="https://drmohamedaboulghar-cell.github.io/dental-center/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Dentist","name":"مركز د. محمد أبو الغار لزراعة وتقويم الأسنان","url":"https://drmohamedaboulghar-cell.github.io/dental-center/","telephone":"+201070752696","image":"https://drmohamedaboulghar-cell.github.io/dental-center/images/reception.webp","address":{"@type":"PostalAddress","streetAddress":"ميدان شرف، شارع الأمين، برج التميز 2، الدور السادس","addressLocality":"شبين الكوم","addressRegion":"المنوفية","addressCountry":"EG"},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Monday","Wednesday"],"opens":"11:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Tuesday","Thursday"],"opens":"14:00","closes":"21:00"}]}
+</script>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -223,6 +35,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <a class="top-call" href="tel:+201070752696">اتصل</a>
   </div>
+  <nav class="nav" aria-label="أقسام الموقع">
+    <a href="./" aria-current="page">الرئيسية</a>
+    <a href="implants/">الزراعة</a>
+    <a href="braces/">التقويم</a>
+    <a href="#visit">المواعيد</a>
+  </nav>
 </div>
 
 <header class="hero">
@@ -230,13 +48,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <h1>زراعة وتقويم الأسنان في شبين الكوم</h1>
     <p class="lead">اتصل واحجز كشف. هنفحص حالتك الأول، وبعدها تاخد خطة علاج مكتوبة بالمدة والتكلفة قبل ما تبدأ.</p>
 
-    <div class="dial">
+    <a class="offer" href="braces/"><strong>تقويم بالتقسيط</strong> بدون مقدم وبدون فوائد <span class="more">تفاصيل التقويم</span></a>
+
+    <div class="dial light">
       <span class="label">رقم الحجز</span>
       <a class="number" href="tel:+201070752696">01070752696</a>
       <div class="btns">
         <a class="btn btn-call" href="tel:+201070752696">اتصل واحجز كشف</a>
         <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">ابعت واتساب</a>
       </div>
+      <p class="open">السبت والاتنين والأربع: 11 الصبح لـ 6 المغرب<br>الأحد والتلات والخميس: 2 الضهر لـ 9 بالليل</p>
     </div>
 
     <ul class="facts">
@@ -254,7 +75,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="band" id="services">
   <div class="wrap">
     <h2>الخدمات</h2>
-    <p class="section-lead">بنتخصص في الزراعة والتقويم، وكمان بنعمل تجميل الأسنان.</p>
+    <p class="section-lead">بنتخصص في الزراعة والتقويم، وكمان بنعمل تركيبات وتجميل الأسنان.</p>
 
     <div class="services-list">
       <article class="service" id="implants">
@@ -268,7 +89,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li>خطة مكتوبة بالمراحل والمدة والتكلفة</li>
             <li>متابعة بعد الزراعة لحد ما تخلص</li>
           </ul>
-          <a class="btn btn-call" href="tel:+201070752696">احجز كشف زراعة</a>
+          <div class="links">
+            <a class="btn btn-call" href="tel:+201070752696">احجز كشف زراعة</a>
+            <a class="btn btn-line" href="implants/">اعرف أكتر عن الزراعة</a>
+          </div>
         </div>
       </article>
 
@@ -284,7 +108,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             <li>الدكتور يشرح لك نوع التقويم المناسب لحالتك والمدة المتوقعة</li>
             <li>زيارات متابعة منتظمة طول فترة العلاج</li>
           </ul>
-          <a class="btn btn-call" href="tel:+201070752696">احجز كشف تقويم</a>
+          <div class="links">
+            <a class="btn btn-call" href="tel:+201070752696">احجز كشف تقويم</a>
+            <a class="btn btn-line" href="braces/">اعرف أكتر عن التقويم</a>
+          </div>
         </div>
       </article>
     </div>
@@ -307,72 +134,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="btns" style="margin-top:1.2rem">
       <a class="btn btn-call" href="tel:+201070752696">احجز كشف</a>
       <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">ابعت صورة حالتك على واتساب</a>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="center">
-  <div class="wrap">
-    <h2>جوه المركز</h2>
-    <p class="section-lead">مكان نضيف ومريح، وأجهزة حديثة.</p>
-    <div class="gallery">
-      <img class="tall" src="images/chair-2.webp" width="926" height="1280" loading="lazy" alt="غرفة الكشف وكرسي الأسنان">
-      <img src="images/waiting.webp" width="1200" height="675" loading="lazy" alt="صالة الانتظار">
-      <img src="images/chair.webp" width="1200" height="675" loading="lazy" alt="كرسي الأسنان">
-    </div>
-  </div>
-</section>
-
-<section id="how">
-  <div class="wrap">
-    <h2>الحجز بيمشي إزاي</h2>
-    <ol class="steps">
-      <li><div><strong>تتصل أو تبعت واتساب</strong><span>نحدد معاك أقرب ميعاد.</span></div></li>
-      <li><div><strong>الكشف</strong><span>الدكتور يفحص حالتك ويسمع منك.</span></div></li>
-      <li><div><strong>الخطة</strong><span>تاخد خطة العلاج بالمدة والتكلفة.</span></div></li>
-      <li><div><strong>العلاج والمتابعة</strong><span>تبدأ لما تكون مرتاح للخطة.</span></div></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band" id="faq">
-  <div class="wrap">
-    <h2>أسئلة بتتسأل كتير</h2>
-    <div class="faq">
-      <details>
-        <summary>أعرف التكلفة قبل ما أبدأ؟</summary>
-        <p>أيوه. بعد الكشف وتقييم الحالة بتاخد خطة العلاج فيها المراحل والتكلفة، وبعدها تقرر.</p>
-      </details>
-      <details>
-        <summary>الزراعة مناسبة لكل حد؟</summary>
-        <p>مش لكل الحالات. الدكتور بيفحص الأول ويقولك إذا كانت الزراعة مناسبة أو فيه بديل أحسن لحالتك.</p>
-      </details>
-      <details>
-        <summary>التقويم للكبار ولا للأطفال بس؟</summary>
-        <p>للاتنين. العمر بيأثر على نوع العلاج ومدته، والدكتور بيحدد ده في الكشف.</p>
-      </details>
-      <details>
-        <summary>ينفع أسأل على الواتساب قبل ما أجي؟</summary>
-        <p>طبعاً. ابعت سؤالك أو حالتك على واتساب ونرد عليك ونحجز لك ميعاد لو حبيت.</p>
-      </details>
-    </div>
-  </div>
-</section>
-
-<section id="visit">
-  <div class="wrap visit">
-    <div>
-      <h2>زورنا في شبين الكوم</h2>
-      <address style="font-style:normal;margin-top:.9rem;font-size:1.15rem;font-weight:600">المنوفية - شبين الكوم - ميدان شرف - شارع الأمين<br>برج التميز 2 - الدور السادس</address>
-      <p class="section-lead">افتح الموقع على الخريطة وهتوصل بسهولة.</p>
-    </div>
-    <div>
-      <a class="num" href="tel:+201070752696">01070752696</a>
-      <div class="btns" style="margin-top:.8rem">
-        <a class="btn btn-call" href="tel:+201070752696">اتصل</a>
-        <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">واتساب</a>
-        <a class="btn btn-line" href="https://maps.app.goo.gl/dTcbmRibB9q3yHnT8" target="_blank" rel="noopener">الموقع على الخريطة</a>
-      </div>
     </div>
   </div>
 </section>
@@ -418,6 +179,77 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="btns" style="margin-top:1.6rem">
       <a class="btn btn-call" href="https://maps.app.goo.gl/dTcbmRibB9q3yHnT8" target="_blank" rel="noopener">شوف كل التقييمات على جوجل</a>
       <a class="btn btn-line" href="https://www.facebook.com/profile.php?id=100093376360165" target="_blank" rel="noopener">صفحتنا على فيس بوك</a>
+    </div>
+  </div>
+</section>
+
+<section id="center">
+  <div class="wrap">
+    <h2>جوه المركز</h2>
+    <p class="section-lead">مكان نضيف ومريح، وأجهزة حديثة.</p>
+    <div class="gallery">
+      <img class="tall" src="images/chair-2.webp" width="926" height="1280" loading="lazy" alt="غرفة الكشف وكرسي الأسنان">
+      <img src="images/waiting.webp" width="1200" height="675" loading="lazy" alt="صالة الانتظار">
+      <img src="images/chair.webp" width="1200" height="675" loading="lazy" alt="كرسي الأسنان">
+    </div>
+  </div>
+</section>
+
+<section class="band" id="how">
+  <div class="wrap">
+    <h2>الحجز بيمشي إزاي</h2>
+    <ol class="steps">
+      <li><div><strong>تتصل أو تبعت واتساب</strong><span>نحدد معاك أقرب ميعاد.</span></div></li>
+      <li><div><strong>الكشف</strong><span>الدكتور يفحص حالتك ويسمع منك.</span></div></li>
+      <li><div><strong>الخطة</strong><span>تاخد خطة العلاج بالمدة والتكلفة.</span></div></li>
+      <li><div><strong>العلاج والمتابعة</strong><span>تبدأ لما تكون مرتاح للخطة.</span></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2>أسئلة بتتسأل كتير</h2>
+    <div class="faq">
+      <details>
+        <summary>أعرف التكلفة قبل ما أبدأ؟</summary>
+        <p>أيوه. بعد الكشف وتقييم الحالة بتاخد خطة العلاج فيها المراحل والتكلفة، وبعدها تقرر.</p>
+      </details>
+      <details>
+        <summary>الزراعة مناسبة لكل حد؟</summary>
+        <p>مش لكل الحالات. الدكتور بيفحص الأول ويقولك إذا كانت الزراعة مناسبة أو فيه بديل أحسن لحالتك.</p>
+      </details>
+      <details>
+        <summary>التقويم للكبار ولا للأطفال بس؟</summary>
+        <p>للاتنين. العمر بيأثر على نوع العلاج ومدته، والدكتور بيحدد ده في الكشف.</p>
+      </details>
+      <details>
+        <summary>ينفع أسأل على الواتساب قبل ما أجي؟</summary>
+        <p>طبعاً. ابعت سؤالك أو حالتك على واتساب ونرد عليك ونحجز لك ميعاد لو حبيت.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="visit">
+  <div class="wrap visit">
+    <div>
+      <h2>زورنا في شبين الكوم</h2>
+      <address style="font-style:normal;margin-top:.9rem;font-size:1.15rem;font-weight:600">المنوفية - شبين الكوم - ميدان شرف - شارع الأمين<br>برج التميز 2 - الدور السادس</address>
+      <p class="section-lead">افتح الموقع على الخريطة وهتوصل بسهولة.</p>
+      <table class="hours">
+        <tr><th scope="row">السبت والاتنين والأربع</th><td>11 الصبح لـ 6 المغرب</td></tr>
+        <tr><th scope="row">الأحد والتلات والخميس</th><td>2 الضهر لـ 9 بالليل</td></tr>
+        <tr><th scope="row">الجمعة</th><td>إجازة</td></tr>
+      </table>
+    </div>
+    <div>
+      <a class="num" href="tel:+201070752696">01070752696</a>
+      <div class="btns" style="margin-top:.8rem">
+        <a class="btn btn-call" href="tel:+201070752696">اتصل</a>
+        <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">واتساب</a>
+        <a class="btn btn-line" href="https://maps.app.goo.gl/dTcbmRibB9q3yHnT8" target="_blank" rel="noopener">الموقع على الخريطة</a>
+      </div>
     </div>
   </div>
 </section>
