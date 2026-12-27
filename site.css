@@ -247,3 +247,5 @@ a.offer .more { display: block; margin-top: .3rem; font-size: 1.05rem; text-deco
   .hero h1 { max-width: none; text-wrap: balance; font-size: clamp(1.8rem, 8.2vw, 3.4rem); }
 }
 @media (max-width: 380px) { .tiles a { padding-inline: .7rem; font-size: 1.02rem; } }
+.options .pitch { margin-top: .8rem; padding-top: .8rem; border-top: 1.5px solid var(--line); font-family: "Cairo", sans-serif; font-weight: 700; font-size: 1.1rem; line-height: 1.6; color: var(--brand); }
+.options ul { margin: .3rem 0 0; padding-inline-start: 1.2rem; }
