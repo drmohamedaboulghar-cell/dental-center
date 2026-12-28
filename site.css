@@ -296,19 +296,44 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
 .more-services { flex-wrap: wrap; gap: .6rem; margin-top: 1.2rem; }
 .more-services a { background: #fff; }
 
-/* Digital scanner feature */
-.scan { background: var(--ink) url(images/bg-scanner.webp) left top / auto 15.5rem no-repeat; color: #fff; padding-top: 16rem; scroll-margin-top: 4rem; }
+/* Sections with a real photo: beside the text on wide screens, above it on phones */
+.photo { position: relative; padding-top: 0; scroll-margin-top: 4rem; --fade: var(--bg); }
+.photo.band { --fade: var(--sage); }
+.photo::before { content: ""; display: block; height: 17rem; margin-bottom: 1.2rem; background: linear-gradient(to top, var(--fade), transparent 38%), var(--img) center / cover no-repeat; }
+.photo .tag { display: inline-block; margin-bottom: .7rem; padding: .2rem .9rem; border-radius: 999px; background: var(--brand); color: #fff; font-weight: 700; }
+.photo h2 { text-wrap: balance; }
+.photo h3 { margin-top: 1.6rem; font-size: 1.3rem; }
+@media (min-width: 900px) {
+  .photo { padding-block: 4.5rem; }
+  .photo::before { position: absolute; inset-block: 0; left: 0; width: 50%; height: auto; margin: 0; background: linear-gradient(to left, var(--fade), transparent 30%), var(--img) center / cover no-repeat; }
+  .photo .wrap { position: relative; min-height: 18rem; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  .photo .wrap > * { max-width: 48%; }
+}
+.photo-sterile { --img: url(images/photo-sterile.webp); }
+.photo-crown { --img: url(images/photo-crown.webp); }
+.photo-shades { --img: url(images/photo-shades.webp); }
+.scan { background: var(--ink); color: #fff; --fade: var(--ink); --img: url(images/photo-scanner.webp); }
 .scan .section-lead { color: #d3e2ef; font-size: 1.15rem; }
-.scan .tag { display: inline-block; margin-bottom: .7rem; padding: .2rem .9rem; border-radius: 999px; background: #8fe3f2; color: var(--ink); font-weight: 700; }
+.scan .tag { background: #8fe3f2; color: var(--ink); }
 .scan .points { margin-block: 1.2rem 1.6rem; }
 .scan .btn-call { background: #fff; color: var(--ink); }
-@media (min-width: 1000px) {
-  .scan { padding-block: 5.5rem; background-position: left center; background-size: auto 100%; }
-  .scan .wrap > * { max-width: 46%; }
-  .scan h2 { text-wrap: balance; }
-}
 .perk { display: flex; align-items: center; gap: .9rem; margin-top: 1rem; padding: .9rem 1.2rem; max-width: 34rem; border-radius: 1rem; background: #d3f1f6; border: 2px solid var(--brand); color: var(--ink); text-decoration: none; line-height: 1.5; }
 .perk svg { flex: none; width: 2.4rem; height: 2.4rem; fill: none; stroke: var(--brand); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .perk strong { display: block; font-family: "Cairo", sans-serif; font-size: 1.3rem; font-weight: 800; }
 .hero .perk + .dial { margin-top: 1rem; }
 .prices + .perk { max-width: none; }
+
+/* Clinic photos behind text */
+.pic-room { background: linear-gradient(to left, rgba(223,234,243,.93), rgba(223,234,243,.74)), url(images/chair.webp) 30% center / cover; }
+.pic-visit { background: linear-gradient(rgba(17,38,64,.80), rgba(17,38,64,.70)), url(images/reception.webp) center / cover; color: #fff; }
+.pic-visit .section-lead, .pic-visit .num { color: #fff; }
+.pic-visit .btn-line { color: #fff; border-color: rgba(255,255,255,.6); }
+.pic-visit .hours th, .pic-visit .hours td { border-color: rgba(255,255,255,.25); }
+@media (min-width: 760px) {
+  .pic-room { background-image: linear-gradient(to left, rgba(223,234,243,.96) 40%, rgba(223,234,243,.30)), url(images/chair.webp); }
+  .pic-room ol.steps { max-width: 62%; grid-template-columns: repeat(3, 1fr); }
+}
+bdi { white-space: nowrap; }
+.perks { display: grid; gap: 1rem; margin-top: 1rem; }
+.perks .perk { margin: 0; max-width: none; }
+@media (min-width: 760px) { .perks { grid-template-columns: 1fr 1fr; } }
