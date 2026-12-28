@@ -319,7 +319,7 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
 .photo-kid { --img: url(images/photo-kid.webp); }
 .photo-kid-2 { --img: url(images/photo-kid-2.webp); }
 .photo-monitor { --img: url(images/photo-monitor.webp); }
-.scan { background: var(--ink); color: #fff; --fade: var(--ink); --img: url(images/photo-scanner.webp); }
+.scan { background: var(--ink); color: #fff; --fade: var(--ink); --img: url(images/photo-scanner-device.webp); }
 .scan .section-lead { color: #d3e2ef; font-size: 1.15rem; }
 .scan .tag { background: #8fe3f2; color: var(--ink); }
 .scan .points { margin-block: 1.2rem 1.6rem; }
