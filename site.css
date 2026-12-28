@@ -312,6 +312,13 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
 .photo-sterile { --img: url(images/photo-sterile.webp); }
 .photo-crown { --img: url(images/photo-crown.webp); }
 .photo-shades { --img: url(images/photo-shades.webp); }
+.photo-xray { --img: url(images/photo-xray.webp); }
+.photo-braces { --img: url(images/photo-braces.webp); }
+.photo-implant { --img: url(images/photo-implant.webp); }
+.photo-smile { --img: url(images/photo-smile.webp); }
+.photo-kid { --img: url(images/photo-kid.webp); }
+.photo-kid-2 { --img: url(images/photo-kid-2.webp); }
+.photo-monitor { --img: url(images/photo-monitor.webp); }
 .scan { background: var(--ink); color: #fff; --fade: var(--ink); --img: url(images/photo-scanner.webp); }
 .scan .section-lead { color: #d3e2ef; font-size: 1.15rem; }
 .scan .tag { background: #8fe3f2; color: var(--ink); }
@@ -320,7 +327,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
 .perk { display: flex; align-items: center; gap: .9rem; margin-top: 1rem; padding: .9rem 1.2rem; max-width: 34rem; border-radius: 1rem; background: #d3f1f6; border: 2px solid var(--brand); color: var(--ink); text-decoration: none; line-height: 1.5; }
 .perk svg { flex: none; width: 2.4rem; height: 2.4rem; fill: none; stroke: var(--brand); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 .perk strong { display: block; font-family: "Cairo", sans-serif; font-size: 1.3rem; font-weight: 800; }
-.hero .perk + .dial { margin-top: 1rem; }
+.hero .perks { max-width: 34rem; }
+.hero .perks + .dial { margin-top: 1rem; }
 .prices + .perk { max-width: none; }
 
 /* Clinic photos behind text */
@@ -331,9 +339,12 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
 .pic-visit .hours th, .pic-visit .hours td { border-color: rgba(255,255,255,.25); }
 @media (min-width: 760px) {
   .pic-room { background-image: linear-gradient(to left, rgba(223,234,243,.96) 40%, rgba(223,234,243,.30)), url(images/chair.webp); }
-  .pic-room ol.steps { max-width: 62%; grid-template-columns: repeat(3, 1fr); }
+  .pic-room ol.steps { max-width: 72%; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); }
 }
 bdi { white-space: nowrap; }
 .perks { display: grid; gap: 1rem; margin-top: 1rem; }
 .perks .perk { margin: 0; max-width: none; }
-@media (min-width: 760px) { .perks { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 900px) { .sheet .perks { grid-template-columns: repeat(3, 1fr); } }
+.perk.free { background: var(--brand); color: #fff; }
+.perk.free svg { stroke: #fff; }
+.pic-room ol.steps li { align-content: start; }
