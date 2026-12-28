@@ -252,7 +252,8 @@ svg { fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round
 .top { color: #fff; background: linear-gradient(to top, rgba(13,30,51,.97) 12%, rgba(13,30,51,.8) 52%, rgba(13,30,51,.12) 90%), #16304f url(images/reception.webp) 54% 100% / auto 122%; }
 .top .wrap { min-height: 26.5rem; display: flex; flex-direction: column; justify-content: flex-end; padding-block: 2rem 4.6rem; }
 .top h1 { font-size: clamp(1.8rem, 8.4vw, 3.5rem); text-wrap: balance; }
-.top .lead { margin-top: .6rem; font-size: 1.1rem; line-height: 1.7; color: #dbe6f1; max-width: 32rem; }
+.top .trust { margin-top: .7rem; font-size: 1.2rem; font-weight: 700; line-height: 1.6; text-wrap: balance; }
+.top .lead { margin-top: .3rem; font-size: 1.1rem; line-height: 1.7; color: #dbe6f1; max-width: 32rem; }
 .cta { display: flex; gap: .7rem; margin-top: 1.2rem; }
 .cta .btn { flex: 0 1 11rem; padding-inline: 1rem; }
 .sheet { position: relative; margin-top: -2.7rem; }
