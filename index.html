@@ -15,9 +15,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preload" href="fonts/cairo-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/tajawal-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="images/reception.webp" as="image" fetchpriority="high">
 <script src="track.js" defer></script>
 <link rel="stylesheet" href="site.css?v=c3cd21f2">
+<link rel="stylesheet" href="motion/motion.css?v=be675524">
+<link rel="preload" href="motion/p0a.bin" as="fetch" crossorigin media="(max-width:760px),(max-aspect-ratio:21/20)">
+<link rel="preload" href="motion/l0a.bin" as="fetch" crossorigin media="(min-width:760.1px) and (min-aspect-ratio:21/20)">
 <link rel="canonical" href="https://aboelghardental.com/">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Dentist","name":"مركز د. محمد أبو الغار لزراعة وتقويم الأسنان","url":"https://aboelghardental.com/","telephone":"+201070752696","image":"https://aboelghardental.com/images/reception.webp","address":{"@type":"PostalAddress","streetAddress":"ميدان شرف، شارع الأمين، برج التميز 2، الدور السادس","addressLocality":"شبين الكوم","addressRegion":"المنوفية","addressCountry":"EG"},"geo":{"@type":"GeoCoordinates","latitude":30.5598125,"longitude":31.0085625},"hasMap":"https://www.google.com/maps?cid=14520890273343198945","openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Saturday","Monday","Wednesday"],"opens":"11:00","closes":"18:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Sunday","Tuesday","Thursday"],"opens":"14:00","closes":"21:00"}]}
@@ -43,17 +45,32 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </div>
 
-<header class="top">
-  <div class="wrap">
-    <h1>زراعة وتقويم الأسنان في شبين الكوم</h1>
-    <p class="trust">انضم لآلاف المرضى الذين وثقوا في د. محمد أبو الغار</p>
-    <p class="lead">نبدأ بالكشف، ثم خطة علاج مكتوبة بالمدة والتكلفة.</p>
-    <div class="cta">
-      <a class="btn btn-call" href="tel:+201070752696">احجز كشف</a>
-      <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">راسلنا واتساب</a>
-    </div>
-  </div>
-</header>
+<section class="story" id="story" data-scenes="0,1,2,3"><div class="stage">
+<canvas aria-hidden="true"></canvas>
+<div class="say on">
+  <h1>زراعة وتقويم الأسنان في شبين الكوم</h1>
+  <p>انضم لآلاف المرضى الذين وثقوا في د. محمد أبو الغار.</p>
+  <div class="btns dup"><a class="btn btn-call" href="tel:+201070752696">احجز كشف</a><a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">راسلنا واتساب</a></div>
+</div>
+<div class="say tight">
+  <h2>زراعة الأسنان من 5,000 جنيه</h2>
+  <p>السعر للزرعة بدون التركيبة. زرعات مصرية وكورية وألمانية، وجميعها بضمان.</p>
+  <ol class="parts"><li>الزرعة تثبت مكان السن المفقود</li><li>الدعامة تركب فوق الزرعة</li><li>تركيبة الزيركون، 3,000 جنيه</li></ol>
+  <div class="btns"><a class="btn btn-more" href="implants/">تفاصيل الزراعة</a></div>
+</div>
+<div class="say tight">
+  <h2>تقويم ثابت 900 جنيه شهرياً</h2>
+  <p><strong>بدون مقدم وبدون فوائد.</strong> بدلاً من 1,000 جنيه شهرياً و6,000 مقدم.</p>
+  <div class="btns"><a class="btn btn-more" href="braces/">تفاصيل التقويم</a></div>
+</div>
+<div class="say">
+  <h2>ابدأ بالكشف<br>وخطة مكتوبة</h2>
+  <p class="narrow">خطة العلاج توضح لك المدة والتكلفة من البداية.</p>
+  <div class="btns dup"><a class="btn btn-call" href="tel:+201070752696">احجز كشف</a><a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">راسلنا واتساب</a></div>
+</div>
+<p class="story-hint" aria-hidden="true">مرر لأسفل<svg width="22" height="14" viewBox="0 0 22 14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M3 3l8 8 8-8"/></svg></p>
+<div class="story-bar"><i></i></div>
+</div></section>
 
 <div class="wrap sheet">
   <nav class="services-nav" aria-label="خدمات المركز">
@@ -343,7 +360,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <p class="section-lead">مكان نظيف ومريح، وأجهزة حديثة.</p>
     <div class="gallery">
       <img class="tall" src="images/chair-2.webp" width="926" height="1280" loading="lazy" alt="غرفة الكشف وكرسي الأسنان">
-      <img src="images/waiting.webp" width="1200" height="675" loading="lazy" alt="صالة الانتظار">
+      <img src="images/reception.webp" width="1200" height="675" loading="lazy" alt="استقبال العيادة وصالة الانتظار">
       <img src="images/chair.webp" width="1200" height="675" loading="lazy" alt="كرسي الأسنان">
     </div>
   </div>
@@ -417,7 +434,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <footer>
   <div class="wrap">
-    مركز د. محمد أبو الغار لزراعة وتقويم الأسنان · شبين الكوم · تختلف نتيجة العلاج من حالة لأخرى وتتحدد بعد الكشف. بعض الصور توضيحية.<br><span dir="ltr" style="unicode-bidi:isolate">Advanced Dental Care · Because Every Smile Matters</span>
+    مركز د. محمد أبو الغار لزراعة وتقويم الأسنان · شبين الكوم · تختلف نتيجة العلاج من حالة لأخرى وتتحدد بعد الكشف. بعض الصور توضيحية.<br>نماذج الأسنان المتحركة من <bdi dir="ltr">BodyParts3D, © The Database Center for Life Science, CC BY 4.0</bdi>، بعد تعديلها.<br><span dir="ltr" style="unicode-bidi:isolate">Advanced Dental Care · Because Every Smile Matters</span>
   </div>
 </footer>
 
@@ -426,5 +443,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   <a class="btn btn-wa" href="https://wa.me/201070752696?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AD%D8%AC%D8%B2%20%D9%83%D8%B4%D9%81">واتساب</a>
 </div>
 
+<script src="motion/motion.js?v=38302bf5"></script>
 </body>
 </html>
