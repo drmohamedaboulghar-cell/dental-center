@@ -23,7 +23,7 @@
   function place(link) {
     if (link.closest('.bar')) return 'bottom_bar';
     if (link.closest('.head')) return 'header';
-    if (link.closest('.top, .hero, .story')) return 'top';
+    if (link.closest('.top, .hero')) return 'top';
     var section = link.closest('[id]');
     return section ? section.id : 'other';
   }

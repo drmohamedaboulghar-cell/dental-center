@@ -10,7 +10,8 @@ let side='', W=0, H=0, top0=0, len=1, tops=[], cur=0, pos=0, vel=0, soft=14, sce
 let HH=0, blobs=[], bits=[], busy=new Set(), gen=0;
 
 // Coarse frames of every scene first. The rest wait for the page to load, and for the visitor to get near the scene.
-let asked=new Set(), ready=document.readyState==='complete'; const thrifty=navigator.connection&&navigator.connection.saveData;
+// Nothing is downloaded until the visitor is within about one screen of the scene.
+let close=false, asked=new Set(), ready=document.readyState==='complete'; const thrifty=navigator.connection&&navigator.connection.saveData;
 async function get(s,n){
   const g=gen, key=s+n; if(asked.has(key)) return; asked.add(key);
   try{
@@ -22,11 +23,12 @@ async function get(s,n){
   }catch(e){ if(g===gen) setTimeout(()=>asked.delete(key),3000); }
 }
 async function load(){
+  if(!close) return;
   const g=++gen; bits.forEach(b=>b&&b.close()); blobs=[]; bits=[]; busy.clear(); asked.clear();
   await get(0,'a'); for(let s=1;s<S&&g===gen;s++) await get(s,'a');
   if(g===gen) fill();
 }
-function fill(){ if(ready&&!thrifty) for(const s of [scene,scene+1]) if(s<S&&(s===scene||asked.has(s+'a'))) get(s,'b'); }
+function fill(){ if(close&&ready&&!thrifty) for(const s of [scene,scene+1]) if(s<S&&(s===scene||asked.has(s+'a'))) get(s,'b'); }
 addEventListener('load',()=>{ ready=true; fill() });
 // Decode only the frames near the current one, off the drawing path
 function feed(){
@@ -46,7 +48,7 @@ function near(c){ const lo=scene*N, hi=lo+N-1, r=Math.round(c);
 function size(){
   const w=stage.clientWidth, s=matchMedia('(max-width:760px),(max-aspect-ratio:21/20)').matches?'p':'l';
   const d=Math.min(devicePixelRatio||1,(s==='p'?Math.max(600,w):Math.max(1440,w))/w), cw=Math.round(w*d);
-  const head=$('.head'); HH=head?head.offsetHeight:0; story.style.setProperty('--hh',HH+'px');
+  const head=$('.head'); HH=head&&getComputedStyle(head).position==='sticky'?head.offsetHeight:0; story.style.setProperty('--hh',HH+'px');
   top0=story.getBoundingClientRect().top+scrollY-HH; const h=stage.clientHeight, ch=Math.round(h*d); len=Math.max(1,story.offsetHeight-h); tops=says.map(e=>e.offsetTop*d);
   if(cw!==W||ch!==H){ cv.width=W=cw; cv.height=H=ch; }
   if(s!==side){ side=s; from=last=null; load(); }
@@ -91,5 +93,7 @@ function tick(now){
 }
 function go(){ if(!running){ running=true; requestAnimationFrame(tick); } }
 addEventListener('scroll',go,{passive:true}); addEventListener('wheel',()=>{soft=7.5},{passive:true}); addEventListener('touchstart',()=>{soft=15},{passive:true}); addEventListener('resize',size); document.fonts&&document.fonts.ready.then(size);
+stage.classList.toggle('busy',IDS[0]===1);
+new IntersectionObserver((e,o)=>{ if(e.some(x=>x.isIntersecting)){ o.disconnect(); close=true; load(); } },{rootMargin:'120% 0px'}).observe(story);
 size();
 }

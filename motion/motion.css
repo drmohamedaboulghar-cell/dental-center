@@ -1,9 +1,6 @@
-/* Scroll-driven 3D scenes at the top of the home and braces pages. Frames and player: motion.js */
+/* Scroll-driven 3D scenes inside the implants and braces pages, below the offer. Frames and player: motion.js */
 body { overflow-x: clip; }
-.head { position: sticky; top: 0; z-index: 15; }
-html { scroll-padding-top: 5rem; }
-.story { padding: 0; --hh: 4.6rem; --bb: calc(4.5rem + env(safe-area-inset-bottom, 0px)); height: 480vh; position: relative; background: #132a47; color: #fff; }
-.story[data-scenes="2"] { height: 230vh; }
+.story { padding: 0; --hh: 0px; --bb: calc(4.5rem + env(safe-area-inset-bottom, 0px)); height: 210vh; position: relative; background: #132a47; color: #fff; }
 .stage { position: sticky; top: var(--hh); height: calc(100vh - var(--hh)); height: calc(100svh - var(--hh)); overflow: hidden; }
 .stage canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .stage::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to left, #132a47f5 34%, #132a47d0 46%, transparent 66%); opacity: 0; transition: opacity .45s; }
@@ -27,7 +24,7 @@ html { scroll-padding-top: 5rem; }
 @keyframes nudge { 50% { transform: translateY(6px); } }
 .story-bar { position: absolute; bottom: 0; inset-inline: 0; height: 4px; background: #ffffff1f; }
 .story-bar i { display: block; height: 100%; background: #8fe3e6; transform-origin: right; transform: scaleX(0); }
-.story + .sheet { margin-top: 1.5rem; }
+.watch { display: inline-block; margin-top: 1rem; font-weight: 700; color: var(--brand); text-underline-offset: .3em; }
 footer bdi { white-space: normal; }
 /* Phones: the fixed call and WhatsApp bar covers the bottom edge and replaces the same buttons in the scenes */
 @media (max-width: 899.9px) {
@@ -45,6 +42,7 @@ footer bdi { white-space: normal; }
   .say .btns { margin-top: 1rem; }
   .say .btns .btn { flex: 1 1 8rem; }
   .say.tight { bottom: calc(var(--bb) + 1.2rem); }
+  .say.tight ~ .story-hint { display: none; }
   .parts { margin-top: .7rem; gap: .1rem; }
   .parts li { padding: .2rem .8rem; line-height: 1.7; }
 }
