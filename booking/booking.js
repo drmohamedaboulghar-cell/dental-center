@@ -6,7 +6,7 @@
   var MONTHS = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
   var EARLY = [11, 18], LATE = [14, 21];
   var HOURS = [LATE, EARLY, LATE, EARLY, LATE, null, EARLY]; // by weekday, Sunday first
-  var ANY = 'أي وقت في هذا اليوم';
+  var ANY = 'أي ساعة تناسبني';
   var $ = function (id) { return document.getElementById(id); };
   var form = $('booking_form'), send = $('send');
 
