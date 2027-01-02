@@ -23,7 +23,7 @@
     return list;
   }
 
-  function hourName(h) { return (h > 12 ? h - 12 : h) + (h < 12 ? ' ص' : h < 15 ? ' ظ' : ' م'); }
+  function hourName(h) { return (h > 12 ? h - 12 : h) + (h < 12 ? ' ص' : ' م'); }
 
   function option(group, value, text, small, wide) {
     var label = document.createElement('label'), input = document.createElement('input'), span = document.createElement('span');
