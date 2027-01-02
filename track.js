@@ -17,6 +17,7 @@
   function eventName(href) {
     if (href.indexOf('tel:') === 0) return 'call_click';
     if (href.indexOf('https://wa.me/') === 0) return 'whatsapp_click';
+    if (href.indexOf(location.origin + '/booking/') === 0) return 'booking_open';
     if (href.indexOf('https://www.google.com/maps/dir/') === 0) return 'directions_click';
   }
 
